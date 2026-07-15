@@ -1,0 +1,113 @@
+{
+  "teacher": {
+    "username": "admin.rao",
+    "password": "teach@2026",
+    "name": "Dr. Lakshmi Rao",
+    "role": "Admissions Officer"
+  },
+  "students": [
+    {
+      "id": "STU1001",
+      "username": "arjun.mehta",
+      "password": "pass1001",
+      "fullName": "Arjun Mehta"
+    },
+    {
+      "id": "STU1002",
+      "username": "sneha.kapoor",
+      "password": "pass1002",
+      "fullName": "Sneha Kapoor"
+    },
+    {
+      "id": "STU1003",
+      "username": "rohan.verma",
+      "password": "pass1003",
+      "fullName": "Rohan Verma"
+    },
+    {
+      "id": "STU1004",
+      "username": "priya.nair",
+      "password": "pass1004",
+      "fullName": "Priya Nair"
+    },
+    {
+      "id": "STU1005",
+      "username": "kabir.singh",
+      "password": "pass1005",
+      "fullName": "Kabir Singh"
+    },
+    {
+      "id": "STU1006",
+      "username": "ananya.iyer",
+      "password": "pass1006",
+      "fullName": "Ananya Iyer"
+    },
+    {
+      "id": "STU1007",
+      "username": "vivaan.rao",
+      "password": "pass1007",
+      "fullName": "Vivaan Rao"
+    },
+    {
+      "id": "STU1008",
+      "username": "diya.chatterjee",
+      "password": "pass1008",
+      "fullName": "Diya Chatterjee"
+    },
+    {
+      "id": "STU1009",
+      "username": "aditya.pillai",
+      "password": "pass1009",
+      "fullName": "Aditya Pillai"
+    },
+    {
+      "id": "STU1010",
+      "username": "meera.joshi",
+      "password": "pass1010",
+      "fullName": "Meera Joshi"
+    }
+  ],
+  "courses": [
+    "B.Tech Computer Science",
+    "B.Tech Electronics",
+    "B.Sc Mathematics",
+    "B.Com Honours",
+    "BBA",
+    "B.A. Economics"
+  ],
+  "seedApplications": {
+    "STU1002": {
+      "fullName": "Sneha Kapoor",
+      "email": "sneha.kapoor@example.com",
+      "phone": "9876500002",
+      "dob": "2007-03-14",
+      "course": "B.Tech Computer Science",
+      "percentage": "92.4",
+      "address": "14 Lake View Road, Pune, MH",
+      "status": "Approved",
+      "submittedOn": "2026-06-18"
+    },
+    "STU1004": {
+      "fullName": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "phone": "9876500004",
+      "dob": "2007-07-22",
+      "course": "B.Sc Mathematics",
+      "percentage": "88.1",
+      "address": "7 Marine Drive, Kochi, KL",
+      "status": "Pending",
+      "submittedOn": "2026-06-25"
+    },
+    "STU1007": {
+      "fullName": "Vivaan Rao",
+      "email": "vivaan.rao@example.com",
+      "phone": "9876500007",
+      "dob": "2006-11-05",
+      "course": "BBA",
+      "percentage": "79.6",
+      "address": "22 MG Road, Bengaluru, KA",
+      "status": "Rejected",
+      "submittedOn": "2026-06-10"
+    }
+  }
+}
